@@ -62,7 +62,7 @@
   try {
     var r = new URLSearchParams(location.search).get('r') || '/';
     // Solo se admiten estas rutas (evita redirecciones a otros sitios)
-    if (r === '/' || r === '/entrevista' || /^\/(entrevista|feria|e|credencial)\/[A-Za-z0-9_-]{8,64}$/.test(r)) destino = r;
+    if (r === '/' || r === '/entrevista' || r === '/empleo' || /^\/empleo\/[A-Za-z0-9_-]{1,64}$/.test(r) || /^\/(entrevista|feria|e|credencial)\/[A-Za-z0-9_-]{8,64}$/.test(r)) destino = r;
   } catch (e) {}
 
   var t0 = Date.now(), MAX = 180000, fin = false;
