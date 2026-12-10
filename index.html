@@ -89,7 +89,7 @@
   try {
     var r = new URLSearchParams(location.search).get('r') || '/';
     // Solo se admiten estas rutas (evita redirecciones a otros sitios)
-    if (r === '/' || r === '/entrevista' || r === '/empleo' || r === '/tablero' || r === '/comercio' || r === '/oferta-comercio' || /^\/empleo\/[A-Za-z0-9_-]{1,64}$/.test(r) || /^\/(entrevista|feria|e|credencial)\/[A-Za-z0-9_-]{8,64}$/.test(r)) destino = r;
+    if (r === '/' || r === '/entrevista' || r === '/empleo' || r === '/tablero' || r === '/comercio' || r === '/oferta-comercio' || /^\/baja-mail\/[0-9a-f-]{36}\/[0-9a-f]{32}$/.test(r) || /^\/empleo\/[A-Za-z0-9_-]{1,64}$/.test(r) || /^\/(entrevista|feria|e|credencial)\/[A-Za-z0-9_-]{8,64}$/.test(r)) destino = r;
   } catch (e) {}
 
   var CUENTA = 45, MAX = 180000, MOSTRAR_A = 1200, CADA = 5;
